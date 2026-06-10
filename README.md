@@ -29,7 +29,7 @@
 └─────────────────────────────────────────────────────────────┘
 ```
 
-I build systems that run on the edge — where latency is measured in **microseconds**, timing guarantees are **non-negotiable**, and the hardware doesn't forgive mistakes.  
+Timing guarantees are **non-negotiable**, and the hardware doesn't forgive mistakes.  
 My stack lives between the silicon and the cloud: firmware in C++, real-time kernels, custom protocols, and industrial communication layers.
 
 Currently studying @ **FEUP** MECE, diving deep into **IIoT**, **critical embedded architectures** and **industrial communications**.
