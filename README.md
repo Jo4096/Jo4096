@@ -57,15 +57,6 @@ Currently studying @ **FEUP** MECE, diving deep into **IIoT**, **critical embedd
 
 </div>
 
----
-
-## `> Languages`
-
-<div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jo4096&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d0d0d&title_color=00FF9F&text_color=c9d1d9)
-
-</div>
 
 ---
 
