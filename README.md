@@ -40,7 +40,7 @@ Currently studying @ **FEUP** MECE, diving deep into **IIoT**, **critical embedd
 
 ```
 [ FIRMWARE & RTOS ]     FreeRTOS · Bare-metal C/C++ · Raspberry Pi Pico (PIO)
-[ INDUSTRIAL ]          PLC Programming IEC IEC 61131-3 · HMIs 
+[ INDUSTRIAL ]          PLC Programming IEC 61131-3 · HMIs 
 [ IoT & PROTOCOLS ]     MQTT · ModbusTCP
 [ SCRIPTING & UI ]      Python · JavaScript · Lua · Node-RED · Winlog
 [ TOOLING ]             Ghidra (firmware RE) · Git · Matlab
